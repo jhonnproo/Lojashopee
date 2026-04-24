@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Super Ofertas - GOTT & Lar</title>
+    <style>
+        :root {
+            --shopee-orange: #ee4d2d;
+            --price-color: #ff4742;
+            --bg-gray: #f5f5f5;
+        }
+
+        body {
+            font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+            background-color: var(--bg-gray);
+            margin: 0;
+            color: #333;
+            padding-bottom: 50px;
+        }
+
+        nav {
+            background-color: var(--shopee-orange);
+            color: white;
+            padding: 15px 5%;
+            display: flex;
+            justify-content: center;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        .logo { font-weight: bold; font-size: 1.5rem; letter-spacing: 1px; }
+
+        .container {
+            max-width: 900px;
+            margin: 20px auto;
+            padding: 0 15px;
+        }
+
+        .product-card {
+            background: white;
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+            margin-bottom: 30px;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .product-image {
+            width: 100%;
+            max-height: 400px;
+            object-fit: contain;
+            background: #fff;
+            padding: 20px 0;
+        }
+
+        .product-details {
+            padding: 25px;
+            text-align: center;
+            border-top: 1px solid #eee;
+        }
+
+        h2 { margin: 0 0 10px 0; font-size: 1.6rem; }
+        
+        .price-tag {
+            color: var(--price-color);
+            font-size: 1.8rem;
+            font-weight: bold;
+            margin-bottom: 20px;
+            display: block;
+        }
+
+        .btn-link {
+            display: block;
+            background-color: var(--shopee-orange);
+            color: white;
+            text-align: center;
+            text-decoration: none;
+            padding: 20px;
+            font-size: 1.3rem;
+            font-weight: bold;
+            border-radius: 8px;
+            transition: all 0.3s;
+            text-transform: uppercase;
+            margin-bottom: 25px;
+        }
+
+        /* Estilo para as fotos extras abaixo dos botões */
+        .extra-photo {
+            width: 100%;
+            max-width: 400px; /* Um pouco maior para destaque */
+            border-radius: 10px;
+            margin: 10px auto;
+            display: block;
+            border: 2px solid #f0f0f0;
+        }
+
+        .pulse-animation {
+            animation: pulse 1.5s infinite;
+            background: linear-gradient(135deg, #ff5722 0%, #ee4d2d 100%);
+            box-shadow: 0 4px 20px rgba(238, 77, 45, 0.4);
+        }
+
+        @keyframes pulse {
+            0% { transform: scale(1); }
+            50% { transform: scale(1.03); }
+            100% { transform: scale(1); }
+        }
+
+        @media (max-width: 600px) {
+            h2 { font-size: 1.3rem; }
+            .price-tag { font-size: 1.5rem; }
+            .extra-photo { max-width: 100%; }
+        }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <div class="logo">VITRINE DE OFERTAS</div>
+    </nav>
+
+    <div class="container">
+        
+        <div class="product-card">
+            <img src="https://cf.shopee.com.br/file/br-11134207-7qukw-lkx2r462v93l9d" alt="Bicicleta GOTT" class="product-image">
+            <div class="product-details">
+                <h2>Bicicleta GOTT T-Force Aro 29</h2>
+                <span class="price-tag">R$ 989,90</span>
+                <a href="https://s.shopee.com.br/1qYLIiFIQa" target="_blank" class="btn-link">
+                    VER OFERTA DA BIKE
+                </a>
+                <img src="https://cf.shopee.com.br/file/br-11134207-7qukw-lkx2r53m6x6u5c" alt="Detalhe da Bicicleta" class="extra-photo">
+            </div>
+        </div>
+
+        <hr style="border: 0; height: 1px; background: #ddd; margin: 40px 0;">
+
+        <div class="product-card">
+            <img src="https://cf.shopee.com.br/file/br-11134207-7qukw-ljm1p2v2j49f2b" alt="Ventilador de Coluna" class="product-image">
+            <div class="product-details">
+                <h2>Ventilador Potente - Oferta de Verão</h2>
+                <span class="price-tag">Preço Especial no Link</span>
+                
+                <a href="https://s.shopee.com.br/901VqIv6rS" target="_blank" class="btn-link pulse-animation">
+                    🌀 COMPRAR VENTILADOR AGORA!
+                </a>
+                <img src="https://cf.shopee.com.br/file/br-11134207-7qukw-ljm1p2v2ksu767" alt="Detalhe do Ventilador" class="extra-photo">
+            </div>
+        </div>
+
+    </div>
+
+</body>
+</html>
